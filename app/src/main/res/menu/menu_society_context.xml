@@ -1,0 +1,4 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/ctx_view_society" android:title="@string/view_details" />
+    <item android:id="@+id/ctx_leave_society" android:title="@string/leave_society" />
+</menu>

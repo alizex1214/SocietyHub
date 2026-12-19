@@ -1,0 +1,5 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/ctx_email" android:title="@string/send_email" />
+    <item android:id="@+id/ctx_copy" android:title="@string/copy_email_address" />
+    <item android:id="@+id/ctx_remove" android:title="@string/remove_member" />
+</menu>

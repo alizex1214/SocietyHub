@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">SocietyHub</string>
+    <string-array name="departments">
+        <item>Computer Science</item>
+        <item>Engineering</item>
+        <item>Business</item>
+        <item>Arts &amp; Humanities</item>
+        <item>Sciences</item>
+    </string-array>
+    <!-- Order MUST match society ids 1..7 seeded in DatabaseHelper -->
+    <string-array name="society_names">
+        <item>Arts Society</item>
+        <item>Dramatics Society</item>
+        <item>Sports Society</item>
+        <item>Media Society</item>
+        <item>Debating Society</item>
+        <item>Music Society</item>
+        <item>Computing Society</item>
+    </string-array>
+
+    <!-- UI text extracted from layouts and menus -->
+    <string name="forgot_password">Forgot password</string>
+    <string name="enter_your_email_to_receive_a_re">Enter your email to receive a reset code</string>
+    <string name="email">Email</string>
+    <string name="send_reset_code">Send reset code</string>
+    <string name="back_to_login">Back to login</string>
+    <string name="create_account">Create account</string>
+    <string name="join_your_university_society">Join your university society</string>
+    <string name="full_name">Full name</string>
+    <string name="student_id">Student ID</string>
+    <string name="department">Department</string>
+    <string name="i_am_a">I am a</string>
+    <string name="student">Student</string>
+    <string name="society_admin">Society Admin</string>
+    <string name="society_you_manage">Society you manage</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="i_accept_the_society_terms">I accept the society terms</string>
+    <string name="register">Register</string>
+    <string name="already_have_an_account_log_in">Already have an account? Log in</string>
+    <string name="societyhub_logo">SocietyHub logo</string>
+    <string name="welcome_back">Welcome back</string>
+    <string name="log_in_to_societyhub">Log in to SocietyHub</string>
+    <string name="log_in">Log in</string>
+    <string name="forgot_password_2">Forgot password?</string>
+    <string name="create_an_account">Create an account</string>
+    <string name="student_student_society_edu_demo">Student: student@society.edu / Demo123\nSociety admin: admin@society.edu / Demo123</string>
+    <string name="join">Join</string>
+    <string name="news">News</string>
+    <string name="event">Event</string>
+    <string name="title">Title</string>
+    <string name="details">Details</string>
+    <string name="event_date_tap_to_pick">Event date (tap to pick)</string>
+    <string name="location">Location</string>
+    <string name="post_to_broadcast">Post to Broadcast</string>
+    <string name="enable_notifications">Enable notifications</string>
+    <string name="logout">Logout</string>
+    <string name="nothing_here_yet">Nothing here yet</string>
+    <string name="more_options">More options</string>
+    <string name="reset_password">Reset password</string>
+    <string name="enter_the_code_and_choose_a_new_">Enter the code and choose a new password</string>
+    <string name="six_digit_code">6-digit code</string>
+    <string name="new_password">New password</string>
+    <string name="confirm_new_password">Confirm new password</string>
+    <string name="update_password">Update password</string>
+    <string name="societyhub">SocietyHub</string>
+    <string name="university_society_management">University Society Management</string>
+    <string name="text">●</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="broadcast">Broadcast</string>
+    <string name="post_update">Post Update</string>
+    <string name="society_members">Society Members</string>
+    <string name="notifications">Notifications</string>
+    <string name="profile">Profile</string>
+    <string name="send_email">Send email</string>
+    <string name="copy_email_address">Copy email address</string>
+    <string name="remove_member">Remove member</string>
+    <string name="save_for_later">Save for later</string>
+    <string name="share">Share</string>
+    <string name="refresh">Refresh</string>
+    <string name="mark_all_notifications_read">Mark all notifications read</string>
+    <string name="about">About</string>
+    <string name="view_details">View details</string>
+    <string name="leave_society">Leave society</string>
+    <string name="my_societies">My Societies</string>
+    <string name="join_society">Join Society</string>
+    <string name="nav_open">Open navigation drawer</string>
+    <string name="nav_close">Close navigation drawer</string>
+</resources>

@@ -1,0 +1,11 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item android:id="@+id/nav_dashboard" android:icon="@drawable/ic_dashboard" android:title="@string/dashboard" />
+        <item android:id="@+id/nav_broadcast" android:icon="@drawable/ic_feed" android:title="@string/broadcast" />
+        <item android:id="@+id/nav_my_societies" android:icon="@drawable/ic_star" android:title="@string/my_societies" />
+        <item android:id="@+id/nav_join" android:icon="@drawable/ic_add" android:title="@string/join_society" />
+        <item android:id="@+id/nav_notifications" android:icon="@drawable/ic_notifications" android:title="@string/notifications" />
+        <item android:id="@+id/nav_profile" android:icon="@drawable/ic_person" android:title="@string/profile" />
+    </group>
+    <item android:id="@+id/nav_logout" android:icon="@drawable/ic_logout" android:title="@string/logout" />
+</menu>

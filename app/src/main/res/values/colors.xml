@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1F3A5F</color>
+    <color name="primary_dark">#14263F</color>
+    <color name="primary_light">#2F5586</color>
+    <color name="accent">#00897B</color>
+    <color name="background">#F4F6F9</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="muted">#5F6B7A</color>
+    <color name="link">#1F3A5F</color>
+    <color name="chip_bg">#E3EAF3</color>
+    <color name="chip_text">#1F3A5F</color>
+    <color name="danger">#C62828</color>
+    <color name="event">#B26A00</color>
+    <color name="news">#1565C0</color>
+    <color name="tile_blue">#1F3A5F</color>
+    <color name="tile_teal">#00897B</color>
+    <color name="tile_indigo">#3949AB</color>
+    <color name="tile_amber">#EF8A00</color>
+    <color name="tile_slate">#546E7A</color>
+</resources>
